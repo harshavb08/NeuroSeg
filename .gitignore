@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter & notebooks
+.ipynb_checkpoints
+*.ipynb_out
+
+# Streamlit cache
+.streamlit/
+.streamlit/cache/
+.streamlit/secrets.toml
+
+# PyTorch / TensorFlow checkpoints
+*.ckpt
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.pb
+logs/
+checkpoints/
+runs/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build & dist
+build/
+dist/
+*.egg-info/
+
+# Workspace
+workspace/
+images/
